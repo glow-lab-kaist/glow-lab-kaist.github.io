@@ -21,6 +21,29 @@
   },
   "publications": [
     {
+      "slug": "trans",
+      "title": "Unpaired Image-to-Image Translation via Anchored Feature Alignment and Structural Preservation",
+      "projectUrl": "https://ku-miil.github.io/TRANS/",
+      "still": {
+        "type": "url",
+        "url": "https://ku-miil.github.io/TRANS/assets/comparisons/h2z-01-trans.png"
+      }
+    },
+    {
+      "slug": "birddreams",
+      "title": "BirdDreams",
+      "projectUrl": "https://research.nvidia.com/labs/sil/projects/birddreams/",
+      "still": {
+        "type": "url",
+        "url": "https://research.nvidia.com/labs/sil/projects/birddreams/assets/images/concept-bird-rgb.webp"
+      },
+      "motion": {
+        "type": "url",
+        "url": "https://research.nvidia.com/labs/sil/projects/birddreams/assets/videos/concept-bird-rgb.mp4",
+        "seek": 0
+      }
+    },
+    {
       "slug": "semantic-svg-generation",
       "title": "Compositional SVG Generation",
       "projectUrl": "https://ku-miil.github.io/semantic-svg-generation/",

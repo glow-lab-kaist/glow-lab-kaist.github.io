@@ -44,6 +44,20 @@
       }
     },
     {
+      "slug": "me-world",
+      "title": "ME-World",
+      "projectUrl": "https://cvlab-kaist.github.io/ME-World/",
+      "still": {
+        "type": "url",
+        "url": "https://cvlab-kaist.github.io/ME-World/images/gallery/real_02_a.jpg"
+      },
+      "motion": {
+        "type": "url",
+        "url": "https://cvlab-kaist.github.io/ME-World/videos/gallery/real_02.mp4",
+        "seek": 0
+      }
+    },
+    {
       "slug": "semantic-svg-generation",
       "title": "Compositional SVG Generation",
       "projectUrl": "https://ku-miil.github.io/semantic-svg-generation/",
